@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @VaniKaushik1994
 - 👀 I’m interested in learning all new digital technology
-- 🌱 I’m currently learning React JS, Redux and Jest
-- 💞️ I’m looking to collaborate on React JS and Jest and any feedback you can provide on my code
+- 🌱 I’m currently learning Python, React JS
+- 💞️ I’m looking to collaborate on my learning and any feedback you can provide on my code
 - 📫 How to reach me: you can add comment or raise ticket here for suggestions
 
 <!---
